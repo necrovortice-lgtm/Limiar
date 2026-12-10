@@ -1,0 +1,6 @@
+{
+  "name": "Limiar: Arena de Sobrevivência",
+  "description": "Jogo 2D top-down de sobrevivência em pixel art com universo de fantasia tecnológica, controles por toque para Android e teclado para desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
